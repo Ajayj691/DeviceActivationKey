@@ -10,5 +10,11 @@
         "key": "Ajay2580",
         "expirydate": "30-12-2026",
         "Allowoffline": true
+    },
+    {
+        "device_id": "9898c271ee9d36c5",
+        "key": "PK6600",
+        "expirydate": "30-12-2026",
+        "Allowoffline": true
     }
 ]
